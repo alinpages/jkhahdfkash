@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>📅 Инвайтинг каждый день</title>
+    <!-- Правильный способ подключения CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/card.css?version=0.1.1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="/static/js/menu.js"></script>
+    <!-- Стили для кнопки "Вверх" -->
+    <link rel="stylesheet" href="/static/css/to-top-style.css">
+</head>
+<body>
+<div class="container">
+    <!-- Подключение бокового меню -->
+    <div id="menu-placeholder"></div>
+    <!-- Основной контент -->
+    <div class="content">
+        <!-- 📅 Инвайтинг каждый день -->
+        <h1 style="text-align: center;">{{inviting_every_day_ru}}</h1>
+        <div
+                style="border: 2px solid #f5c6cbf5; background-color: #f8d7da; padding: 20px; border-radius: 10px; margin: 20px 0; font-family: Arial, sans-serif;">
+            <h3 style="color: #721c24; margin: 0 0 10px;">ПРИМЕЧАНИЕ:</h3>
+            <p style="color: #721c24; margin: 0; font-size: 16px;">
+                ⚠️ {{program_name}} отправляет приглашения в Telegram исключительно по <strong>username</strong>. Он
+                выполняет эту задачу <strong>последовательно</strong>, а не параллельно, чтобы обеспечить
+                максимальную надежность. Пожалуйста, обратите внимание, что {{program_name}} <strong>не может</strong>
+                выполнять инвайтинг в <strong>Telegram-каналы</strong>.
+            </p>
+        </div>
+        <hr/> <!-- Горизонтальная линия-->
+        <p>
+            Во время выполнения функции «{{inviting_every_day_ru}}» {{program_name}} производит инвайтинг каждый день в
+            выбранное вами время и позволяет приглашать неограниченное число участников со стороны {{program_name}}.
+            Если на аккаунт Telegram будет получено предупреждение во время приглашения в группу за отправку спама или
+            флуд,
+            а свободных аккаунтов больше нет, программа завершит работу и сообщит об этом пользователю.
+        </p>
+        <p>Перед началом выполнения инвайтинга в вашу группу, выполните следующие действия, если они ранее не были
+            выполнены:</p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ <strong>🔗 Запишите ссылку на группу в настройках {{program_name}}</strong> См. <a
+                href="{{ url_for('link_entry') }}">Запись ссылки</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/settings/link_entry.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ 📊 Пропишите лимиты на аккаунт См. <a href="{{ url_for('account_limits') }}">Лимиты на аккаунт</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/settings/account_limits.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ 🔄 Подключите аккаунты к {{program_name}} <a href="{{ url_for('connect_accounts') }}">(см.
+            Подключение
+            аккаунтов Telegram к {{ program_name }})</a> или скопируйте session файл аккаунта в папку <code>{{program_name}}/user_data/accounts/inviting</code>.<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            Если нет аккаунта в {{program_name}}, в папке inviting, то программа выдаст предупреждение.
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <img src="/static/images/inviting.png" width="40%" alt="Telegram Master">
+            </p>
+            5️⃣ 👥 Выполните парсинг участников группы См. <a href="{{ url_for('parsing') }}">Парсинг участников
+            группы</a>.<br>
+            6️⃣ Запустить функцию "{{time_between_subscriptions_ru}}".<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/settings/time_between_subscriptions.png" alt="Telegram Master" width="40%">
+            </p>
+            <p>
+                Ввести:<br>
+            </p>
+            <blockquote>
+                - Час запуска инвайтинга<br>
+                - Минуты запуска инвайтинга<br>
+            </blockquote>
+            7️⃣ Нажать "Готово".<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/done_button.png" alt="Telegram Master"
+                     width="40%">
+            </p>
+            <p>После выполнения этих шагов вы можете приступить к инвайтингу.</p>
+            <hr/> <!-- Горизонтальная линия-->
+            <h2>▶️ Запуск {{inviting_every_day_ru}}</h2>
+            1️⃣ <strong>📋 Перейдите в меню "Инвайтинг"</strong>.<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/inviting/inviting_menu.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ <strong>🚀 Запустите функцию "{{inviting_every_day_ru}}"</strong>.<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/inviting/inviting_ru.png" alt="Telegram Master" width="40%">
+            </p>
+            <p>В окне программы вы увидите все ранее настроенные функции программы для {{inviting_ru}}.</p>
+            <p>Например, такие, как:</p>
+            <blockquote>
+                * Лимит на аккаунт<br>
+                * Всего username в базе данных<br>
+                * Подключенные аккаунты<br>
+                * Количество подключенных аккаунтов<br>
+            </blockquote>
+            3️⃣ Выберите в выпадающем списке группу, в которую вы хотите инвайтить.
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/inviting/group_selection.png" alt="Telegram Master" width="50%">
+            </p>
+            4️⃣ Нажмите кнопку "{{start_inviting_button}}"".
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <img src="/static/images/inviting/inviting_start.png" width="50%" alt="Telegram Master">
+            </p>
+            <p>
+                После окончания инвайтинга, программа выдаст уведомление об окончании инвайтинга.<br>
+            </p>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <img src="/static/images/inviting/notification_about_the_end_of_invitation.png" width="40%"
+                     alt="Telegram Master">
+            </p>
+        </blockquote>
+        <div
+                style="border: 2px solid #f5c6cbf5; background-color: #f8d7da; padding: 20px; border-radius: 10px; margin: 20px 0; font-family: Arial, sans-serif;">
+            <p style="color: #a19b9b; margin: 0; font-size: 16px;">
+            <p>Во время инвайтинга программа удаляет из базы
+                <code>{{program_name}}/user_data/software_database.db</code> данные тех пользователей, которых добавил
+                аккаунт или попытался добавить, но не смог. {{program_name}} записывает действия в лог-файл
+                (<code>{{program_name}}/user_data/log/log.log</code>).
+            </p>
+        </div>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Кнопка "Вверх" -->
+        <a href="#" id="to-top" title="Вверх"><i class="fas fa-chevron-up" aria-hidden="true"></i></a>
+    </div>
+</div>
+</body>
+</html>

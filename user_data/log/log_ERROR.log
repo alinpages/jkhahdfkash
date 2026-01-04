@@ -1,0 +1,1997 @@
+2026-01-01 14:25:42.182 | ERROR    | src.features.auth.logging_in:loging:85 - The number of file parts is invalid (caused by SendMediaRequest)
+2026-01-01 15:17:44.051 | ERROR    | __main__:route_change:379 - ❌ Ошибка UI/Route: Button.__init__() got an unexpected keyword argument 'text'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER PRO_FIXED\main.py", line 416, in <module>
+    ft.app(target=main)
+    │  │          └ <function main at 0x000002589A7FFF60>
+    │  └ <function app at 0x0000025897C1A340>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\utils\deprecated.py", line 40, in wrapper
+    return func(*args, **kwargs)
+           │     │       └ {'target': <function main at 0x000002589A7FFF60>}
+           │     └ ()
+           └ <function app at 0x0000025898FF1580>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 43, in app
+    return run(*new_args, **kwargs)
+           │    │           └ {'target': <function main at 0x000002589A7FFF60>}
+           │    └ [<function main at 0x000002589A7FFF60>]
+           └ <function run at 0x00000258956BA2A0>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x00000258975E1C60>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000258B2627490>
+           │      └ <function Runner.run at 0x0000025897AA9B20>
+           └ <asyncio.runners.Runner object at 0x00000258B476EA10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-4' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x0000025897AA7600>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x00000258B476EA10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000025897B6F920>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x0000025897AA93A0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x00000258975E27A0>
+    └ <Handle <TaskStepMethWrapper object at 0x00000258B59E2B90>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000258B59E2B90>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000258B59E2B90>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000258B59E2B90>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 260, in on_session_created
+    await main(session.page)
+          │    │       └ <property object at 0x000002589903CF40>
+          │    └ <flet.messaging.session.Session object at 0x00000258B257FC90>
+          └ <function main at 0x000002589A7FFF60>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER PRO_FIXED\main.py", line 403, in main
+    await route_change(None)
+          └ <function main.<locals>.route_change at 0x00000258B5A09440>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER PRO_FIXED\main.py", line 74, in route_change
+    await main_menu_program(page)
+          │                 └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          └ <function main_menu_program at 0x00000258B59B4180>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER PRO_FIXED\src\gui\main_menu.py", line 67, in main_menu_program
+    ft.ElevatedButton(
+    │  └ <class 'flet.controls.material.elevated_button.ElevatedButton'>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\utils\deprecated.py", line 60, in new_init
+    orig_init(self, *args, **kwargs)
+    │         │      │       └ {'width': 300, 'height': 35, 'text': '🚀 Инвайтинг', 'on_click': <function main_menu_program.<locals>.<lambda> at 0x00000258B5...
+    │         │      └ ()
+    │         └ <unprintable ElevatedButton object>
+    └ <function Button.__init__ at 0x0000025899315A80>
+
+TypeError: Button.__init__() got an unexpected keyword argument 'text'
+2026-01-01 23:13:12.235 | ERROR    | __main__:route_change:453 - ❌ Ошибка UI/Route: View.__init__() got multiple values for argument 'controls'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\main.py", line 141, in _ensure_top_view_matches
+    ft.View(
+    │  └ <class 'flet.controls.core.view.View'>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+TypeError: View.__init__() got multiple values for argument 'controls'
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\main.py", line 503, in <module>
+    ft.app(target=main)
+    │  │          └ <function main at 0x0000021026DD8400>
+    │  └ <function app at 0x000002100A351940>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\utils\deprecated.py", line 40, in wrapper
+    return func(*args, **kwargs)
+           │     │       └ {'target': <function main at 0x0000021026DD8400>}
+           │     └ ()
+           └ <function app at 0x000002100A350040>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 43, in app
+    return run(*new_args, **kwargs)
+           │    │           └ {'target': <function main at 0x0000021026DD8400>}
+           │    └ [<function main at 0x0000021026DD8400>]
+           └ <function run at 0x0000021008F61940>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000021008969BC0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000210249EBA60>
+           │      └ <function Runner.run at 0x0000021008DDDDA0>
+           └ <asyncio.runners.Runner object at 0x0000021026B77210>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x0000021008DDB880>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000021026B77210>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000021008EA7BA0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x0000021008DDD620>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000002100891AA20>
+    └ <Handle <TaskStepMethWrapper object at 0x0000021026E37280>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x0000021026E37280>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x0000021026E37280>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x0000021026E37280>()>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\main.py", line 448, in route_change
+    _ensure_top_view_matches(current_route)
+    │                        └ '/bio_menu'
+    └ <function main.<locals>._ensure_top_view_matches at 0x0000021026E50680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\main.py", line 159, in _ensure_top_view_matches
+    page.views.append(ft.View(current_route, controls=[ft.Text("⚠️ Recovery view")]))
+    │    │     │      │  │    │                        │  └ <class 'flet.controls.core.text.Text'>
+    │    │     │      │  │    │                        └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+    │    │     │      │  │    └ '/bio_menu'
+    │    │     │      │  └ <class 'flet.controls.core.view.View'>
+    │    │     │      └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+    │    │     └ <method 'append' of 'list' objects>
+    │    └ [View(_i=76, _c='View', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, ...
+    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+
+TypeError: View.__init__() got multiple values for argument 'controls'
+2026-01-02 00:10:44.342 | ERROR    | src.core.utils:find_filess:81 - ❌ Ошибка! Директория D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\user_data\accounts\inviting не найдена!
+2026-01-02 00:10:44.358 | ERROR    | src.core.utils:find_filess:81 - ❌ Ошибка! Директория D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\user_data\accounts\inviting не найдена!
+2026-01-02 00:10:44.359 | ERROR    | __main__:route_change:398 - ❌ Ошибка UI/Route: object of type 'NoneType' has no len()
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\main.py", line 441, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x0000018F1A91E0C0>
+    │  └ <function run at 0x0000018F7CA767A0>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000018F7C471800>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x0000018F1A7A0DD0>
+           │      └ <function Runner.run at 0x0000018F7C8E99E0>
+           └ <asyncio.runners.Runner object at 0x0000018F1753C290>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-4' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x0000018F7C8E74C0>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000018F1753C290>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000018F7C9AF7E0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x0000018F7C8E9260>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000018F7C426660>
+    └ <Handle <TaskStepMethWrapper object at 0x0000018F1A958310>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x0000018F1A958310>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x0000018F1A958310>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x0000018F1A958310>()>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\main.py", line 148, in route_change
+    await InvitingToAGroup().inviting_without_limits(page=page)
+          │                                               └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          └ <class 'src.features.account.TGInviting.InvitingToAGroup'>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\src\features\account\TGInviting.py", line 189, in inviting_without_limits
+    await self.data_for_inviting(lv, page)  # Отображение информации о настройках инвайтинга
+          │    │                 │   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │                 └ ListView(_i=127, _c='ListView', data=None, key=None, expand=10, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=...
+          │    └ <function InvitingToAGroup.data_for_inviting at 0x0000018F092165C0>
+          └ <src.features.account.TGInviting.InvitingToAGroup object at 0x0000018F173A5450>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\src\features\account\TGInviting.py", line 57, in data_for_inviting
+    f"Всего подключенных аккаунтов: {len(find_filesss)}\n", lv, page)
+                                                            │   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+                                                            └ ListView(_i=127, _c='ListView', data=None, key=None, expand=10, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=...
+
+TypeError: object of type 'NoneType' has no len()
+2026-01-02 00:12:23.551 | ERROR    | src.core.utils:find_filess:81 - ❌ Ошибка! Директория D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\user_data\accounts\bio не найдена!
+2026-01-02 00:13:13.642 | ERROR    | __main__:route_change:398 - ❌ Ошибка UI/Route: [WinError 3] Системе не удается найти указанный путь: 'user_data/accounts'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\main.py", line 441, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x0000020DC5E02DE0>
+    │  └ <function run at 0x0000020DA80B67A0>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000020DA7AC1800>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x0000020DC5C94610>
+           │      └ <function Runner.run at 0x0000020DA7F299E0>
+           └ <asyncio.runners.Runner object at 0x0000020DC28D2BD0>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-4' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x0000020DA7F274C0>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000020DC28D2BD0>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000020DA7FEF7E0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x0000020DA7F29260>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000020DA7A76660>
+    └ <Handle <TaskStepMethWrapper object at 0x0000020DC61A8EB0>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x0000020DC61A8EB0>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x0000020DC61A8EB0>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x0000020DC61A8EB0>()>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\main.py", line 165, in route_change
+    await TGChek().checking_for_spam_bots(page=page)
+          │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          └ <class 'src.features.account.TGChek.TGChek'>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\src\features\account\TGChek.py", line 55, in checking_for_spam_bots
+    for folder in find_folders(directory_path="user_data/accounts"):
+                  └ <function find_folders at 0x0000020DAB9F9300>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\src\core\utils.py", line 92, in find_folders
+    for x in os.listdir(directory_path):
+             │  │       └ 'user_data/accounts'
+             │  └ <built-in function listdir>
+             └ <module 'os' (frozen)>
+
+FileNotFoundError: [WinError 3] Системе не удается найти указанный путь: 'user_data/accounts'
+2026-01-02 00:28:18.722 | ERROR    | src.core.utils:find_filess:81 - ❌ Ошибка! Директория D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean\user_data\accounts\bio не найдена!
+2026-01-02 16:37:55.415 | ERROR    | src.features.account.TGConnect:connecting_session_accounts:493 - ❌ Ошибка: module 'flet' has no attribute 'FilePickerResultEvent'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC2F20>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC2F20>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC2F20>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC2F20>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 360, in route_change
+    await _safe_call(
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGConnect.connecting_session_accounts at 0x00000282A1EE8AC0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 433, in connecting_session_accounts
+    async def btn_click(e: ft.FilePickerResultEvent) -> None:
+                           └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+AttributeError: module 'flet' has no attribute 'FilePickerResultEvent'
+2026-01-02 16:38:09.507 | ERROR    | __main__:_safe_call:182 - ❌ Ошибка в 'checking_creating_contact_list': find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 310, in route_change
+    await _safe_call("checking_creating_contact_list", cp.checking_creating_contact_list(page=page))
+          │                                            │  │                                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                            │  └ <function CheckingProgram.checking_creating_contact_list at 0x0000028287C0AB60>
+          │                                            └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object CheckingProgram.checking_creating_contact_list at 0x00000282A204DA80>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\core\checking_program.py", line 122, in checking_creating_contact_list
+    if not find_filess(directory_path=path_contact_folder, extension=self.account_extension):
+           │                          │                              │    └ 'session'
+           │                          │                              └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+           │                          └ 'D:\\ALEX ESC SRC\\СЛИВЫ СКРИПТОВ\\TEST MASTER PRO\\MASTER_PRO_FIXED_NO_GREY_v2\\project_clean_FIXED\\user_data\\accounts\\co...
+           └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.255 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'answering_machine'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.262 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'banned'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.273 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'bio'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.283 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'contact'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.290 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'creating'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.299 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'inviting'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.306 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'parsing'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.314 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'reactions'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.321 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'reactions_list'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.330 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'send_message'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.337 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'subscription'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.345 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'unsubscribe'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:39:27.351 | ERROR    | src.features.account.TGConnect:check_for_spam:155 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 232, in route_change
+    await _safe_call("checking_for_spam_bots", TGChek().checking_for_spam_bots(page=page))
+          │                                    │                                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                    └ <class 'src.features.account.TGChek.TGChek'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGChek.checking_for_spam_bots at 0x00000282A202E680>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGChek.py", line 61, in checking_for_spam_bots
+    await self.TGConnect.check_for_spam(page=page, folder_name=folder)
+          │    │         │                   │                 └ 'viewing'
+          │    │         │                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │         └ <function TGConnect.check_for_spam at 0x0000028290753740>
+          │    └ <src.features.account.TGConnect.TGConnect object at 0x00000282A2064A10>
+          └ <src.features.account.TGChek.TGChek object at 0x00000282A20EEAD0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 97, in check_for_spam
+    for session_name in find_filess(directory_path=f"user_data/accounts/{folder_name}",
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:40:50.224 | ERROR    | __main__:_safe_call:182 - ❌ Ошибка в 'checking_creating_groups': find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC1B40>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC1B40>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC1B40>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC1B40>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 369, in route_change
+    await _safe_call("checking_creating_groups", cp.checking_creating_groups(page=page))
+          │                                      │  │                             └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                      │  └ <function CheckingProgram.checking_creating_groups at 0x0000028287C0AC00>
+          │                                      └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object CheckingProgram.checking_creating_groups at 0x00000282A204E5E0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\core\checking_program.py", line 131, in checking_creating_groups
+    if not find_filess(directory_path=path_creating_folder, extension=self.account_extension):
+           │                          │                               │    └ 'session'
+           │                          │                               └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+           │                          └ 'D:\\ALEX ESC SRC\\СЛИВЫ СКРИПТОВ\\TEST MASTER PRO\\MASTER_PRO_FIXED_NO_GREY_v2\\project_clean_FIXED\\user_data\\accounts\\cr...
+           └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:41:05.739 | ERROR    | src.features.account.TGConnect:connecting_session_accounts:493 - ❌ Ошибка: module 'flet' has no attribute 'FilePickerResultEvent'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A1FC3100>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 360, in route_change
+    await _safe_call(
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGConnect.connecting_session_accounts at 0x00000282A1EEACE0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGConnect.py", line 433, in connecting_session_accounts
+    async def btn_click(e: ft.FilePickerResultEvent) -> None:
+                           └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+AttributeError: module 'flet' has no attribute 'FilePickerResultEvent'
+2026-01-02 16:41:56.417 | ERROR    | __main__:_safe_call:182 - ❌ Ошибка в 'checking_sending_to_personal': find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 377, in route_change
+    await _safe_call("checking_sending_to_personal", cp.checking_sending_to_personal(page=page))
+          │                                          │  │                                 └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                          │  └ <function CheckingProgram.checking_sending_to_personal at 0x0000028287C0A660>
+          │                                          └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object CheckingProgram.checking_sending_to_personal at 0x00000282A204E5E0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\core\checking_program.py", line 42, in checking_sending_to_personal
+    if not find_filess(directory_path=path_send_message_folder, extension=self.account_extension):
+           │                          │                                   │    └ 'session'
+           │                          │                                   └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+           │                          └ 'D:\\ALEX ESC SRC\\СЛИВЫ СКРИПТОВ\\TEST MASTER PRO\\MASTER_PRO_FIXED_NO_GREY_v2\\project_clean_FIXED\\user_data\\accounts\\se...
+           └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:42:11.731 | ERROR    | __main__:_safe_call:182 - ❌ Ошибка в 'checking_for_bio': find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 393, in route_change
+    await _safe_call("checking_for_bio", cp.checking_for_bio(page=page))
+          │                              │  │                     └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                              │  └ <function CheckingProgram.checking_for_bio at 0x0000028287C0AAC0>
+          │                              └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object CheckingProgram.checking_for_bio at 0x00000282A1FB7E60>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\core\checking_program.py", line 113, in checking_for_bio
+    if not find_filess(directory_path=path_bio_folder, extension=self.account_extension):
+           │                          │                          │    └ 'session'
+           │                          │                          └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+           │                          └ 'D:\\ALEX ESC SRC\\СЛИВЫ СКРИПТОВ\\TEST MASTER PRO\\MASTER_PRO_FIXED_NO_GREY_v2\\project_clean_FIXED\\user_data\\accounts\\bio'
+           └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:42:11.738 | ERROR    | src.features.account.TGAccountBIO:change_photo_profile:245 - ❌ Ошибка: find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201D6C0>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 394, in route_change
+    await _safe_call("change_photo_profile_gui", AccountBIO().change_photo_profile_gui(page))
+          │                                      │                                     └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                      └ <class 'src.features.account.TGAccountBIO.AccountBIO'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object AccountBIO.change_photo_profile_gui at 0x00000282A1FF7ED0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGAccountBIO.py", line 61, in change_photo_profile_gui
+    await self.account_actions.change_photo_profile(page)
+          │    │               │                    └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │    │               └ <function AccountActions.change_photo_profile at 0x0000028290758400>
+          │    └ <src.features.account.TGAccountBIO.AccountActions object at 0x00000282A25F4D50>
+          └ <src.features.account.TGAccountBIO.AccountBIO object at 0x00000282A2564D10>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGAccountBIO.py", line 230, in change_photo_profile
+    for session_name in find_filess(directory_path=self.directory_path, extension=self.extension):
+                        │                          │    │                         │    └ 'session'
+                        │                          │    │                         └ <src.features.account.TGAccountBIO.AccountActions object at 0x00000282A25F4D50>
+                        │                          │    └ 'D:\\ALEX ESC SRC\\СЛИВЫ СКРИПТОВ\\TEST MASTER PRO\\MASTER_PRO_FIXED_NO_GREY_v2\\project_clean_FIXED\\user_data\\accounts\\bio'
+                        │                          └ <src.features.account.TGAccountBIO.AccountActions object at 0x00000282A25F4D50>
+                        └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:42:19.814 | ERROR    | __main__:_safe_call:182 - ❌ Ошибка в 'checking_for_setting_reactions': find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201DFC0>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A201DFC0>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A201DFC0>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201DFC0>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 257, in route_change
+    await _safe_call("checking_for_setting_reactions", cp.checking_for_setting_reactions(page=page))
+          │                                            │  │                                   └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                            │  └ <function CheckingProgram.checking_for_setting_reactions at 0x0000028287C0A8E0>
+          │                                            └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object CheckingProgram.checking_for_setting_reactions at 0x00000282A204E0A0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\core\checking_program.py", line 86, in checking_for_setting_reactions
+    if not find_filess(directory_path=path_reactions_folder, extension=self.account_extension):
+           │                          │                                │    └ 'session'
+           │                          │                                └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+           │                          └ 'D:\\ALEX ESC SRC\\СЛИВЫ СКРИПТОВ\\TEST MASTER PRO\\MASTER_PRO_FIXED_NO_GREY_v2\\project_clean_FIXED\\user_data\\accounts\\re...
+           └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:42:30.438 | ERROR    | __main__:_safe_call:182 - ❌ Ошибка в 'checking_for_parsing_single_groups': find_filess() got an unexpected keyword argument 'extension'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201CF40>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A201CF40>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A201CF40>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201CF40>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 289, in route_change
+    await _safe_call("checking_for_parsing_single_groups", cp.checking_for_parsing_single_groups(page=page))
+          │                                                │  │                                       └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                                                │  └ <function CheckingProgram.checking_for_parsing_single_groups at 0x0000028287C0AA20>
+          │                                                └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object CheckingProgram.checking_for_parsing_single_groups at 0x00000282A204C2E0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\core\checking_program.py", line 104, in checking_for_parsing_single_groups
+    if not find_filess(directory_path=path_accounts_folder, extension=self.account_extension):
+           │                          │                               │    └ 'session'
+           │                          │                               └ <src.core.checking_program.CheckingProgram object at 0x00000282A1D51510>
+           │                          └ 'D:\\ALEX ESC SRC\\СЛИВЫ СКРИПТОВ\\TEST MASTER PRO\\MASTER_PRO_FIXED_NO_GREY_v2\\project_clean_FIXED\\user_data\\accounts'
+           └ <function find_filess at 0x0000028287C098A0>
+
+TypeError: find_filess() got an unexpected keyword argument 'extension'
+2026-01-02 16:42:30.447 | ERROR    | __main__:_safe_call:182 - ❌ Ошибка в 'parse_groups': module 'flet' has no attribute 'FilePickerResultEvent'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x00000282A1FD27A0>
+    │  └ <function run at 0x00000282842E5620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x0000028283D258A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x00000282A1E5C9F0>
+           │      └ <function Runner.run at 0x000002828418DA80>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002828418B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x0000028289933A10>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x0000028284253880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002828418D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000028283CDE700>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201CF40>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x00000282A201CF40>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x00000282A201CF40>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x00000282A201CF40>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 290, in route_change
+    await _safe_call("parse_groups", ParsingGroupMembers().parse_groups(page))
+          │                          │                                  └ Page(_i=1, _c='Page', data=None, key=None, expand=None, expand_loose=False, col=12, opacity=1.0, tooltip=None, badge=None, vi...
+          │                          └ <class 'src.features.account.TGParsing.ParsingGroupMembers'>
+          └ <function main.<locals>._safe_call at 0x00000282A202B6A0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object ParsingGroupMembers.parse_groups at 0x00000282A1F81380>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\MASTER_PRO_FIXED_NO_GREY_v2\project_clean_FIXED\src\features\account\TGParsing.py", line 281, in parse_groups
+    async def btn_click(e: ft.FilePickerResultEvent) -> None:
+                           └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+AttributeError: module 'flet' has no attribute 'FilePickerResultEvent'
+2026-01-04 13:08:24.911 | ERROR    | src.features.account.TGConnect:connecting_session_accounts:493 - ❌ Ошибка: FilePicker.__init__() got an unexpected keyword argument 'on_result'
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\ТГ МАСТЕР(Сейчас с ним работаю)\project_clean_FIXED_READY\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x000001CAABA7A840>
+    │  └ <function run at 0x000001CA8DD05620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x000001CA8DB158A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x000001CAAB9149F0>
+           │      └ <function Runner.run at 0x000001CA8DB7DA80>
+           └ <asyncio.runners.Runner object at 0x000001CA934A00D0>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000001CA8DB7B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x000001CA934A00D0>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x000001CA8DC43880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001CA8DB7D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001CA8DACE700>
+    └ <Handle <TaskStepMethWrapper object at 0x000001CAABA73160>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x000001CAABA73160>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x000001CAABA73160>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x000001CAABA73160>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\ТГ МАСТЕР(Сейчас с ним работаю)\project_clean_FIXED_READY\main.py", line 360, in route_change
+    await _safe_call(
+          └ <function main.<locals>._safe_call at 0x000001CAABAE7740>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\ТГ МАСТЕР(Сейчас с ним работаю)\project_clean_FIXED_READY\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object TGConnect.connecting_session_accounts at 0x000001CAABAB4820>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\ТГ МАСТЕР(Сейчас с ним работаю)\project_clean_FIXED_READY\src\features\account\TGConnect.py", line 466, in connecting_session_accounts
+    pick_files_dialog = ft.FilePicker(on_result=event_handler(btn_click))  # Инициализация выбора файлов
+                        │  │                    │             └ <function TGConnect.connecting_session_accounts.<locals>.btn_click at 0x000001CAABAECD60>
+                        │  │                    └ <function event_handler at 0x000001CA91679760>
+                        │  └ <class 'flet.controls.services.file_picker.FilePicker'>
+                        └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+TypeError: FilePicker.__init__() got an unexpected keyword argument 'on_result'
+2026-01-04 13:12:36.267 | ERROR    | src.core.sqlite_working_tools:select_records_with_limit:161 - ❌ Ошибка: no such table: usernames
+Traceback (most recent call last):
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\ТГ МАСТЕР(Сейчас с ним работаю)\project_clean_FIXED_READY\main.py", line 559, in <module>
+    ft.run(main)
+    │  │   └ <function main at 0x000001CAABA7A840>
+    │  └ <function run at 0x000001CA8DD05620>
+    └ <module 'flet' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\flet\\__init__.py'>
+
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packages\flet\app.py", line 96, in run
+    return asyncio.run(
+           │       └ <function run at 0x000001CA8DB158A0>
+           └ <module 'asyncio' from 'C:\\Users\\Alex\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\__init__.py'>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object run_async at 0x000001CAAB9149F0>
+           │      └ <function Runner.run at 0x000001CA8DB7DA80>
+           └ <asyncio.runners.Runner object at 0x000001CA934A00D0>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<run_async() running at C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\site-packa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000001CA8DB7B560>
+           │    └ <ProactorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x000001CA934A00D0>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x000001CA8DC43880>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001CA8DB7D300>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001CA8DACE700>
+    └ <Handle <TaskStepMethWrapper object at 0x000001CAABA72DA0>()>
+  File "C:\Users\Alex\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x000001CAABA72DA0>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x000001CAABA72DA0>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x000001CAABA72DA0>()>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\ТГ МАСТЕР(Сейчас с ним работаю)\project_clean_FIXED_READY\main.py", line 481, in route_change
+    await _safe_call(
+          └ <function main.<locals>._safe_call at 0x000001CAABAE7740>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\ТГ МАСТЕР(Сейчас с ним работаю)\project_clean_FIXED_READY\main.py", line 180, in _safe_call
+    return await coro
+                 └ <coroutine object SettingPage.output_the_input_field at 0x000001CAAB9F53C0>
+
+  File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\ТГ МАСТЕР(Сейчас с ним работаю)\project_clean_FIXED_READY\src\features\settings\setting.py", line 116, in output_the_input_field
+    records: list = await self.db_handler.select_records_with_limit(table_name=table_name, limit=None)
+                          │    │          │                                    └ 'usernames'
+                          │    │          └ <function DatabaseHandler.select_records_with_limit at 0x000001CA91678F40>
+                          │    └ <src.core.sqlite_working_tools.DatabaseHandler object at 0x000001CAAC075B90>
+                          └ <src.features.settings.setting.SettingPage object at 0x000001CAAC075ED0>
+
+> File "D:\ALEX ESC SRC\СЛИВЫ СКРИПТОВ\TEST MASTER PRO\ТГ МАСТЕР(Сейчас с ним работаю)\project_clean_FIXED_READY\src\core\sqlite_working_tools.py", line 151, in select_records_with_limit
+    self.cursor.execute(f"SELECT * from {table_name}")  # Выполняем SQL-запрос на чтение всех записей из таблицы
+    │    │      └ <method 'execute' of 'sqlite3.Cursor' objects>
+    │    └ <sqlite3.Cursor object at 0x000001CAAC0BBCC0>
+    └ <src.core.sqlite_working_tools.DatabaseHandler object at 0x000001CAAC075B90>
+
+sqlite3.OperationalError: no such table: usernames

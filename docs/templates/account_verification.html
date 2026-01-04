@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Проверка аккаунтов</title>
+    <!-- Правильный способ подключения CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/card.css?version=0.1.1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="/static/js/menu.js"></script>
+    <!-- Стили для кнопки "Вверх" -->
+    <link rel="stylesheet" href="/static/css/to-top-style.css">
+</head>
+<body>
+<div class="container">
+    <!-- Подключение бокового меню -->
+    <div id="menu-placeholder"></div>
+    <!-- Основной контент -->
+    <div class="content">
+        <h1 style="text-align: center;">✅ Проверка аккаунтов</h1>
+        <div class="card-container">
+            <div class="card">
+                <p class="heading">✅ Проверка</p>
+                <p>✅ Проверка через SpamBot</p>
+                <button class="card-button"><a href="#Checking_via_spam_bot">Перейти</a></button>
+            </div>
+            <div class="card">
+                <p class="heading">✅ Проверка</p>
+                <p>✅ Проверка на валидность</p>
+                <button class="card-button"><a href="#Validity_check">Перейти</a></button>
+            </div>
+            <div class="card">
+                <p class="heading">✅ Переименование</p>
+                <p>✅ Переименование аккаунтов</p>
+                <button class="card-button"><a href="#Renaming_accounts">Перейти</a></button>
+            </div>
+            <div class="card">
+                <p class="heading">✅ Проверка</p>
+                <p>✅ Полная проверка</p>
+                <button class="card-button"><a href="#Full_check">Перейти</a></button>
+            </div>
+        </div>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Заголовок с центровкой текста -->
+        <h2 id="Checking_via_spam_bot" style="text-align: center;">✅ Проверка через SpamBot</h2>
+        <p><a href="https://t.me/SpamBot">SpamBot</a> — бот, который позволяет проверить, есть ли ограничения на
+            аккаунте в Telegram. Если несколько человек пожаловались на вас за распространение спама, то можно получить
+            ограничение на отправку сообщений новым контактам. Здесь же можно подать апелляцию.</p>
+        <p>Результат проверки через @spambot может быть одним из трёх:</p>
+        <blockquote>
+            1️⃣ Без ограничений.<br>
+            2️⃣ «Блок до XXX» — надо подождать до указанной даты.<br>
+            3️⃣ «Спамблок» — блок аккаунта Telegram.<br>
+        </blockquote>
+        <p>
+            🚀 Для проверки аккаунтов через <a href="https://t.me/SpamBot">@spambot</a> и их валидности, следуйте
+            этим шагам:
+        </p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Нажмите на кнопку <b>🔍 Проверка аккаунтов</b>.<br/>
+            3️⃣ Дождитесь завершения проверки ⏳ .<br/>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/account_verification/account_verification.png" alt="Telegram Master"
+                     width="40%">
+            </p>
+            4️⃣ Результаты сохранятся в log-файле: <b>{{program_name}}/user_data/log/log.log</b>.
+        </blockquote>
+        <p>
+            📊 По итогам проверки, <b>{{program_name}}</b> распределяет аккаунты по трем категориям:
+            <b>🚫 banned (заблокированные)</b>, <b>❌ invalid_account (недействительные)</b>. Если аккаунт без
+            ограничений, он останется без сортировки.
+        </p>
+        <p>
+            📁 <b>{{program_name}}</b> сканирует все папки в директории <b>{{program_name}}/user_data/accounts</b>,
+            а так же переименовывает session файлы аккаунтов номером телефона, что соответствует номеру телефона
+            аккаунта.
+        </p>
+        <p>
+            ⚠️ Если в терминале, не отобразилась информация, что процесс проверки не окончен и программа не выполняет
+            действий, значит попался не валидный аккаунт с нарушенной структурой файловой системы файла. Удалите не
+            валидный аккаунт по пути написанной программой.
+        </p>
+        <!-- Изображение с центровкой -->
+        <p style="text-align: center;">
+            <img src="/static/images/1.png" width="40%" alt="Telegram Master">
+        </p>
+        <div style="border: 2px solid #f5c6cbf5; background-color: #f8d7da; padding: 20px; border-radius: 10px; margin: 20px 0; font-family: Arial, sans-serif;">
+            <h3 style="color: #721c24; margin: 0 0 10px;">ПРИМЕЧАНИЕ:</h3>
+            <p style="color: #721c24; margin: 0; font-size: 16px;">
+                ⚠️ Папка с названием <b>{{program_name}}/user_data/accounts/invalid_account</b> не проверяется. Сюда
+                автоматически перемещаются невалидные аккаунты.<br><br>
+                Не проверяйте свои аккаунты через <b>@spambot</b> чаще одного раза в день. Частые проверки могут вызвать
+                подозрения и привести к блокировке или удалению аккаунта.</p>
+        </div>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Заголовок с центровкой текста -->
+        <h2 id="Validity_check" style="text-align: center;">✅ Проверка на валидность</h2>
+        Программа проверяет аккаунты на валидность.
+        <blockquote>
+            <p>
+                Для проверки аккаунтов на валидность, следуйте этим шагам:
+            </p>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Нажмите на кнопку <b>🔍 Проверка аккаунтов</b>.<br/>
+            3️⃣ Нажмите на кнопку <b>✅ Проверка на валидность</b><br/>
+            4️⃣ Дождитесь завершения проверки ⏳ .<br/>
+        </blockquote>
+        <p>
+            📊 По итогам проверки, <b>{{program_name}}</b> распределяет аккаунты по трем категориям:
+            <b>🚫 banned (заблокированные)</b>, <b>❌ invalid_account (недействительные)</b>. Если аккаунт без
+            ограничений, он останется без сортировки.
+        </p>
+        <p>
+            📁 <b>{{program_name}}</b> сканирует все папки в директории <b>{{program_name}}/user_data/accounts</b>,
+            а так же переименовывает session файлы аккаунтов номером телефона, что соответствует номеру телефона
+            аккаунта.
+        </p>
+        <p>
+            ⚠️ Если в терминале, не отобразилась информация, что процесс проверки не окончен и программа не выполняет
+            действий, значит попался не валидный аккаунт с нарушенной структурой файловой системы файла. Удалите не
+            валидный аккаунт по пути написанной программой.
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Заголовок с центровкой текста -->
+        <h2 id="Renaming_accounts" style="text-align: center;">✅ Переименование аккаунтов</h2>
+        Программа берет номер телефона аккаунта и переименовывает его в соответствии с номером телефона
+        <blockquote>
+            <p>Для проверки аккаунтов на валидность, следуйте этим шагам:</p>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Нажмите на кнопку <b>🔍 Проверка аккаунтов</b>.<br/>
+            3️⃣ Нажмите на кнопку <b>✅ Переименование аккаунтов</b><br/>
+            4️⃣ Дождитесь завершения проверки ⏳ .<br/>
+        </blockquote>
+        <!-- Изображение с центровкой -->
+        <p style="text-align: center;">
+            <!-- Пример правильного пути к изображению -->
+            <img src="/static/images/account_verification/account_verification.png" alt="Telegram Master" width="40%">
+        </p>
+        <div style="border: 2px solid #f5c6cbf5; background-color: #f8d7da; padding: 20px; border-radius: 10px; margin: 20px 0; font-family: Arial, sans-serif;">
+            <h3 style="color: #721c24; margin: 0 0 10px;">ПРИМЕЧАНИЕ:</h3>
+            <p style="color: #721c24; margin: 0; font-size: 16px;">
+                По завершении проверки программа выведет уведомление о её успешном окончании 🎉. Если в процессе
+                возникнут ошибки, либо проверка завершится без них, все события будут зафиксированы в лог-файле
+                (user_data/log.log) для дальнейшего анализа 📋✨.</p>
+        </div>
+        <p>
+            📊 По итогам проверки, <b>{{program_name}}</b> переименовывает аккаунты в соответствии с номером телефона
+            аккаунта. Если имя аккаунта соответствует номеру телефона аккаунта, то ограничений,
+            он останется без переименования.
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Заголовок с центровкой текста -->
+        <h2 id="Full_check" style="text-align: center;">✅ Полная проверка</h2>
+        Программа проверяет аккаунт на валидность, переименовывает аккаунт в соответствии с номером телефона аккаунта,
+        проверяет аккаунт через <b>@spambot</b>.
+        <blockquote>
+            <p>
+                Для полной проверки аккаунтов, следуйте этим шагам:
+            <p>
+                1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+                {{program_name}}</a>).<br>
+                <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Нажмите на кнопку <b>🔍 Проверка аккаунтов</b>.<br/>
+            3️⃣ Нажмите на кнопку <b>✅ Полная проверка</b><br/>
+            4️⃣ Дождитесь завершения проверки ⏳ .<br/>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/account_verification/account_verification.png" alt="Telegram Master"
+                     width="40%">
+            </p>
+        </blockquote>
+        <div style="border: 2px solid #f5c6cbf5; background-color: #f8d7da; padding: 20px; border-radius: 10px; margin: 20px 0; font-family: Arial, sans-serif;">
+            <h3 style="color: #721c24; margin: 0 0 10px;">ПРИМЕЧАНИЕ:</h3>
+            <p style="color: #721c24; margin: 0; font-size: 16px;">
+                По завершении проверки программа выведет уведомление о её успешном окончании 🎉. Если в процессе
+                возникнут ошибки, либо проверка завершится без них, все события будут зафиксированы в лог-файле
+                (user_data/log.log) для дальнейшего анализа 📋✨.</p>
+        </div>
+        Программа проверяет аккаунт на валидность, переименовывает аккаунт в соответствии с номером телефона аккаунта,
+        проверяет аккаунт через <b>@spambot</b>.
+        <!-- Кнопка "Вверх" -->
+        <a href="#" id="to-top" title="Вверх"><i class="fas fa-chevron-up" aria-hidden="true"></i></a>
+    </div>
+</div>
+</body>
+</html>

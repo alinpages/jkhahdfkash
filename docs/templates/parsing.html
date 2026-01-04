@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>🔎 Парсинг</title>
+    <!-- Правильный способ подключения CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/card.css?version=0.1.1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="/static/js/menu.js"></script>
+    <!-- Стили для кнопки "Вверх" -->
+    <link rel="stylesheet" href="/static/css/to-top-style.css">
+</head>
+<body>
+<div class="container">
+    <!-- Подключение бокового меню -->
+    <div id="menu-placeholder"></div>
+    <!-- Основной контент -->
+    <div class="content">
+        <h1 style="text-align: center;">🔎 Парсинг ({{program_name}})</h1>
+        <!-- Меню навигации -->
+        <div class="card-container">
+            <div class="card">
+                <!-- 🔎 Парсинг одной группы - групп -->
+                <p class="heading">🔎 Парсинг</p>
+                <p>{{parse_single_or_multiple_groups}}</p>
+                <button class="card-button"><a href="#parsing_one_group">Перейти</a></button>
+            </div>
+            <div class="card">
+                <!-- 📂 Парсинг выбранной группы из подписанных пользователем -->
+                <p class="heading">📂 Парсинг</p>
+                <p>{{parse_selected_user_subscribed_group}}</p>
+                <button class="card-button"><a href="#parsing_groups_channels">Перейти</a></button>
+            </div>
+            <div class="card">
+                <!-- 👥 Парсинг активных участников группы -->
+                <p class="heading">👥 Парсинг</p>
+                <p>{{parse_active_group_members}}</p>
+                <button class="card-button"><a href="#parsing_active_members">Перейти</a></button>
+            </div>
+            <div class="card">
+                <!-- 🗑️ Очистка списка от ранее спарсенных данных -->
+                <p class="heading">📜 Парсинг</p>
+                <p>{{parse_account_subscribed_groups_channels}}</p>
+                <button class="card-button"><a href="#parsing_selected_group">Перейти</a></button>
+            </div>
+            <div class="card">
+                <!-- 📜 Парсинг групп / каналов на которые подписан аккаунт -->
+                <p class="heading">🗑️ Очистка</p>
+                <p>{{clear_previously_parsed_data_list}}</p>
+                <button class="card-button"><a href="#clear_list">Перейти</a></button>
+            </div>
+            <div class="card">
+                <!-- 📋 Импорт списка от ранее спарсенных данных -->
+                <p class="heading">📋 Импорт</p>
+                <p>{{importing_a_list_of_parsed_data}}</p>
+                <button class="card-button"><a href="#importing_a_list_of_parsed_data">Перейти</a></button>
+            </div>
+        </div>
+        <div
+                style="border: 2px solid #f5c6cbf5; background-color: #f8d7da; padding: 20px; border-radius: 10px; margin: 20px 0; font-family: Arial, sans-serif;">
+            <h3 style="color: #721c24; margin: 0 0 10px;">ПРИМЕЧАНИЕ:</h3>
+            <p style="color: #721c24; margin: 0; font-size: 16px;">
+                ⚠️ {{program_name}} автоматически сравнивает полученные данные по идентификаторам (ID) и удаляет
+                дубликаты.<br>
+                Важно отметить, что <strong>{{program_name}}</strong> не имеет возможности парсить каналы.<br>
+            </p>
+        </div>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- 🔎 Парсинг одной группы - групп -->
+        <h2 id="parsing_one_group" style="text-align: center;">{{parse_single_or_multiple_groups}}</h2>
+        <p>Для формирования списка пользователей (username), выполните следующие действия:<br></p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Подключить аккаунты к {{program_name}} <a href="{{ url_for('connect_accounts') }}">(см. Подключение
+            аккаунтов Telegram к {{program_name}})</a> или скопировать session файл аккаунта в папку
+            <code>{{program_name}}/user_data/accounts/parsing</code><br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Перейти в Настройки.<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/settings/settings.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ Сформировать список групп в разделе «Формирование списка чатов каналов»<br>
+            5️⃣ Перейти в раздел «Парсинг»<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/parsing.png" alt="Telegram Master" width="40%">
+            </p>
+            6️⃣ Выбрать функцию «Парсинг одной группы - групп».<br>
+        </blockquote>
+        <p>
+            Во время парсинга результаты записываются в базу данных (в файл
+            <code>{{program_name}}/user_data/software_database.db</code> в таблицу members)<br>
+            Если вы уже выполняли Парсинг ранее, программа добавит участников в ранее созданный список (в файл
+            <code>{{program_name}}/user_data/software_database.db</code> в таблицу members).<br>
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- 📂 Парсинг выбранной группы из подписанных пользователем -->
+        <h2 id="parsing_groups_channels" style="text-align: center;">{{parse_selected_user_subscribed_group}}</h2>
+        <p>
+            Для парсинга выбранной группы из подписанных пользователем - на которые подписан аккаунт(ы), выполните
+            следующие действия:<br>
+        </p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Подключить аккаунты к {{program_name}} <a href="{{ url_for('connect_accounts') }}">(см. Подключение
+            аккаунтов Telegram к {{program_name}})</a><br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Перейти в раздел <a href="{{ url_for('parsing') }}">🔍 Парсинг</a><br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/parsing.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ Выбрать функцию <a href="{{ url_for('parsing') }}">📂 Парсинг выбранной группы из подписанных
+            пользователем</a><br>
+            5️⃣ Выбрать группу из выпадающего списка.<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/parsing_1.png" alt="Telegram Master" width="40%">
+            </p>
+        </blockquote>
+        <div style="border: 2px solid #f5c6cbf5; background-color: #f8d7da; padding: 20px; border-radius: 10px; margin: 20px 0; font-family: Arial, sans-serif;">
+            <p style="color: #721c24; margin: 0; font-size: 16px;">
+                Во время парсинга результаты записываются в базу данных (в файл
+                <code>{{program_name}}/user_data/software_database.db</code> в таблицу members)<br>
+                Если вы уже выполняли Парсинг ранее, программа данные в ранее созданный список (в файл
+                <code>{{program_name}}/user_data/software_database.db</code> в таблицу <b>members</b>).<br>
+            </p>
+        </div>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- 👥 Парсинг активных участников группы -->
+        <h2 id="parsing_active_members" style="text-align: center;">{{parse_active_group_members}}</h2>
+        <p>
+            Для формирования списка пользователей <b>(username)</b>, выполните следующие действия:<br>
+        </p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Подключить аккаунты к {{program_name}} <a href="{{ url_for('connect_accounts') }}">(см. Подключение
+            аккаунтов Telegram к {{program_name}})</a> или скопировать session файл аккаунта в папку
+            <code>{{program_name}}/user_data/accounts/parsing</code><br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Перейти в раздел «Парсинг»<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/parsing.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ Выбрать функцию «<a href="{{ url_for('parsing') }}">🔍 Парсинг активных участников группы</a>».<br>
+            5️⃣ Ввести ссылку в графическое меню на чат с которого будет происходить сбор "<b>активных
+            участников</b>".<br>
+            6️⃣ Ввести количество сообщений в графическое меню, которые будут парсится. <br>
+            7️⃣ Дождаться окончания парсинга.<br>
+        </blockquote>
+        <p>
+            Во время парсинга результаты записываются в базу данных (в базу данных
+            <code>{{program_name}}/user_data/software_database.db</code> в таблицу members)<br>
+            Если вы уже выполняли "Парсинг" ранее, программа добавит участников в ранее созданный список (в файл
+            <code>{{program_name}}/user_data/software_database.db</code> в таблицу <b>members</b>).<br>
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- 📜 Парсинг групп / каналов на которые подписан аккаунт -->
+        <h2 id="parsing_selected_group" style="text-align: center;">{{parse_account_subscribed_groups_channels}}</h2>
+        <p>
+            Для формирования списка пользователей (username) методом выбора группы из подписанных групп аккаунта
+            выполните следующие действия:
+        </p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Подключить аккаунты к {{program_name}} <a href="{{ url_for('connect_accounts') }}">(см. Подключение
+            аккаунтов Telegram к {{program_name}})</a> или скопировать session файл аккаунта в папку
+            <code>{{program_name}}/user_data/accounts/parsing</code><br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Перейти в раздел «Парсинг».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/parsing.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ Выбрать функцию «Парсинг выбранной группы из подписанных пользователем».<br>
+            5️⃣ Ввести номер соответствующий группе, которую нужно парсить.<br>
+        </blockquote>
+        <p>
+            Во время парсинга результаты записываются в базу данных (в файл
+            <code>{{program_name}}/user_data/software_database.db</code> в таблицу members)<br>
+            Если вы уже выполняли Парсинг ранее, программа добавит участников в ранее созданный список (в файл
+            <code>{{program_name}}/user_data/software_database.db</code> в таблицу members).<br>
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- 🗑️ Очистка списка от ранее спарсенных данных -->
+        <h2 id="clear_list" style="text-align: center;">{{clear_previously_parsed_data_list}}</h2>
+        <p>
+            Для очистки списка от ранее собранных данных (username), выполните следующие действия:<br>
+        </p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Перейти в раздел «<a href="{{ url_for('parsing') }}">🔍 Парсинг</a>»<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/parsing.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Выбрать функцию «Очистка списка от ранее спарсенных данных».<br>
+        </blockquote>
+        <p>
+            После выполненных действий {{program_name}} очистит базу данных (файл
+            <code>{{program_name}}/user_data/software_database.db</code> в таблицу members).<br>
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- 📋 Импорт списка от ранее спарсенных данных -->
+        <h2 id="importing_a_list_of_parsed_data" style="text-align: center;">{{importing_a_list_of_parsed_data}}</h2>
+        <p>
+            Для импорта списка ранее собранных данных (username), выполните следующие действия:<br>
+        </p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Перейти в раздел «<a href="{{ url_for('parsing') }}">🔍 Парсинг</a>»<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/parsing.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Выбрать функцию «📋 Импорт списка от ранее спарсенных данных».<br>
+        </blockquote>
+        <p>
+            После выполнения этих действий {{program_name}} сохранит данные в файле
+            <code>{{program_name}}/user_data/parsed_chat_participants.xlsx</code>. Эти данные будут взяты из таблицы
+            members.
+            Обратите внимание, что файл <code>parsed_chat_participants.xlsx</code> будет перезаписан.
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Кнопка "Вверх" -->
+        <a href="#" id="to-top" title="Вверх"><i class="fas fa-chevron-up" aria-hidden="true"></i></a>
+    </div>
+</div>
+</body>
+</html>

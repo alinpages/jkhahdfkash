@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Изменение BIO</title>
+    <!-- Правильный способ подключения CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/card.css?version=0.1.1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="/static/js/menu.js"></script>
+    <!-- Стили для кнопки "Вверх" -->
+    <link rel="stylesheet" href="/static/css/to-top-style.css">
+</head>
+<body>
+<div class="container">
+    <!-- Подключение бокового меню -->
+    <div id="menu-placeholder"></div>
+    <div class="content">
+        <h1 style="text-align: center;">Изменение BIO</h1>
+        <!-- Меню навигации -->
+        <div class="card-container">
+            <div class="card">
+                <!-- 🔄 Изменение username -->
+                <p class="heading">{{changing_the_username}}</p>
+                <p>{{changing_the_username}}</p>
+                <button class="card-button"><a href="#changing_the_username">Перейти</a></button>
+            </div>
+            <div class="card">
+                <!-- 🖼️ Изменение фото -->
+                <p class="heading">{{changing_the_photo}}</p>
+                <p>{{changing_the_photo}}</p>
+                <button class="card-button"><a href="#changing_the_photo">Перейти</a></button>
+            </div>
+            <div class="card">
+                <!-- ✏️ Изменение описания -->
+                <p class="heading">{{changing_the_description}}</p>
+                <p>{{changing_the_description}}</p>
+                <button class="card-button"><a href="#changing_the_description">Перейти</a></button>
+            </div>
+            <div class="card">
+                <!-- 📝 Изменение имени -->
+                <p class="heading">{{name_change_n}}</p>
+                <p>{{name_change_n}}</p>
+                <button class="card-button"><a href="#name_change_n">Перейти</a></button>
+            </div>
+            <div class="card">
+                <!-- 📝 Изменение фамилии -->
+                <p class="heading">{{name_change_f}}</p>
+                <p>{{name_change_f}}</p>
+                <button class="card-button"><a href="#name_change_f">Перейти</a></button>
+            </div>
+        </div>
+        <!-- Заголовок с центровкой текста -->
+        <h2 id="changing_the_username" style="text-align: center;">{{changing_the_username}}</h2>
+        <p>
+            Во время выполнения функции «Изменить имя username» {{ program_name }}
+            заменяет username пользователя аккаунта Telegram.
+        </p>
+        <p>Перед тем как изменить username пользователя, выполните следующие действия:</p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Подключите аккаунты к {{program_name}}. Если вы ещё не подключили их, <a
+                href="{{ url_for('connect_accounts') }}">(см. Подключение аккаунтов Telegram к {{program_name}})</a>. Вы
+            также можете скопировать файл сессии аккаунта в папку
+            <code>{{program_name}}/user_data/accounts/bio</code>.<br/>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Перейдите в «Редактирование BIO».<br/>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/editing_bio/editing_bio_menu.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ Выберите функцию «Изменение username».<br/>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/editing_bio/changing_the_username.png" alt="Telegram Master" width="40%">
+            </p>
+            5️⃣ Введите новый username в поле ввода.<br/>
+            6️⃣ Нажмите «Готово».<br/>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/done_button.png" alt="Telegram Master" width="40%">
+            </p>
+        </blockquote>
+        <p>
+            После выполнения этих действий username пользователя вашего аккаунта Telegram изменится и программа выведет
+            уведомление.
+            <!-- Изображение с центровкой -->
+        <p style="text-align: center;">
+            <!-- Пример правильного пути к изображению -->
+            <img src="/static/images/editing_bio/editing_bio.png" alt="Telegram Master" width="40%">
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <h2 id="changing_the_photo" style="text-align: center;">{{changing_the_photo}}</h2>
+        <p>
+            Во время выполнения функции «Изменение фото» {{program_name}} заменяет описание профиля пользователя
+            аккаунта Telegram.
+        </p>
+        <p>Перед тем как изменить фото пользователя, выполните следующие действия:</p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Подключите аккаунты к {{program_name}}. Если вы ещё не подключили их, <a
+                href="{{ url_for('connect_accounts') }}">(см. Подключение аккаунтов Telegram к {{program_name}})</a>. Вы
+            также можете скопировать файл сессии аккаунта в папку
+            <code>{{program_name}}/user_data/accounts/bio</code>.<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Перейдите в «Редактирование BIO».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/editing_bio/editing_bio_menu.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ Расположите фото для профиля в папке <code>{{program_name}}/user_data/bio</code><br>
+            5️⃣ Выберите функцию «Изменение фото».<br>
+        </blockquote>
+        <p>
+            После выполнения этих действий фото пользователя вашего аккаунта Telegram изменится и программа выведет
+            уведомление.
+            <!-- Изображение с центровкой -->
+        <p style="text-align: center;">
+            <!-- Пример правильного пути к изображению -->
+            <img src="/static/images/editing_bio/editing_bio.png" alt="Telegram Master" width="40%">
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <h2 id="changing_the_description" style="text-align: center;">{{changing_the_description}}</h2>
+        <p>
+            Во время выполнения функции «Изменение описания» {{program_name}} заменяет описание профиля пользователя
+            аккаунта Telegram.
+        </p>
+        <p>Перед тем как изменить описание пользователя, выполните следующие действия:</p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Подключите аккаунты к {{program_name}}. Если вы ещё не подключили их, <a
+                href="{{ url_for('connect_accounts') }}">(см. Подключение аккаунтов Telegram к {{program_name}})</a>. Вы
+            также можете скопировать файл сессии аккаунта в папку
+            <code>{{program_name}}/user_data/accounts/bio</code>.<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Перейдите в «Редактирование BIO».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/editing_bio/editing_bio_menu.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ Выберите функцию «Изменение описания».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/editing_bio/changing_the_description.png" alt="Telegram Master" width="40%">
+            </p>
+            5️⃣ Введите новое описание пользователя в поле ввода.<br>
+            6️⃣ Нажмите «Готово».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/done_button.png" alt="Telegram Master" width="40%">
+            </p>
+        </blockquote>
+        <p>
+            После выполнения этих действий описание пользователя вашего аккаунта Telegram изменится и программа выведет
+            уведомление.
+            <!-- Изображение с центровкой -->
+        <p style="text-align: center;">
+            <!-- Пример правильного пути к изображению -->
+            <img src="/static/images/editing_bio/editing_bio.png" alt="Telegram Master" width="40%">
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <h2 id="name_change_n" style="text-align: center;">{{name_change_n}}</h2>
+        <p>
+            Во время выполнения функции «Изменение имени» {{ program_name }} заменяет username пользователя аккаунта
+            Telegram.
+        </p>
+        <p>Перед тем как изменить имя пользователя, выполните следующие действия:</p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Подключите аккаунты к {{program_name}}. Если вы ещё не подключили их, <a
+                href="{{ url_for('connect_accounts') }}">(см. Подключение аккаунтов Telegram к {{program_name}})</a>. Вы
+            также можете скопировать файл сессии аккаунта в папку
+            <code>{{program_name}}/user_data/accounts/bio</code>.<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Перейдите в «Редактирование BIO».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/editing_bio/editing_bio_menu.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ Выберите функцию «Изменение имени».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/editing_bio/name_change_n.png" alt="Telegram Master" width="40%">
+            </p>
+            5️⃣ Введите новое имя пользователя в поле ввода.<br>
+            6️⃣ Нажмите «Готово».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/done_button.png" alt="Telegram Master" width="40%">
+            </p>
+        </blockquote>
+        <p>
+            После выполнения этих действий имя пользователя вашего аккаунта Telegram изменится и программа выведет
+            уведомление.
+            <!-- Изображение с центровкой -->
+        <p style="text-align: center;">
+            <!-- Пример правильного пути к изображению -->
+            <img src="/static/images/editing_bio/editing_bio.png" alt="Telegram Master" width="40%">
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <h2 id="name_change_f" style="text-align: center;">{{name_change_f}}</h2>
+        <p>
+            Во время выполнения функции «Изменение фамилии» {{program_name}} заменяет описание профиля пользователя
+            аккаунта Telegram.
+        </p>
+        <p>Перед тем как изменить фамилию пользователя, выполните следующие действия:</p>
+        <blockquote>
+            1️⃣ Запустить {{program_name}} (см. <a href="{{ url_for('launch_telegrammaster') }}">Запуск
+            {{program_name}}</a>).<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+            </p>
+            2️⃣ Подключите аккаунты к {{program_name}}. Если вы ещё не подключили их, <a
+                href="{{ url_for('connect_accounts') }}">(см. Подключение аккаунтов Telegram к {{program_name}})</a>. Вы
+            также можете скопировать файл сессии аккаунта в папку
+            <code>{{program_name}}/user_data/accounts/bio</code>.<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/connecting_accounts/connecting_accounts.png" alt="Telegram Master" width="40%">
+            </p>
+            3️⃣ Перейдите в «Редактирование BIO».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/editing_bio/editing_bio_menu.png" alt="Telegram Master" width="40%">
+            </p>
+            4️⃣ Выберите функцию «Изменение фамилии».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/editing_bio/name_change_f.png" alt="Telegram Master" width="40%">
+            </p>
+            5️⃣ Введите новую фамилию пользователя в поле ввода.<br>
+            6️⃣ Нажмите «Готово».<br>
+            <!-- Изображение с центровкой -->
+            <p style="text-align: center;">
+                <!-- Пример правильного пути к изображению -->
+                <img src="/static/images/done_button.png" alt="Telegram Master" width="40%">
+            </p>
+        </blockquote>
+        <p>
+            После выполнения этих действий фамилия пользователя вашего аккаунта Telegram изменится и программа выведет
+            уведомление.
+            <!-- Изображение с центровкой -->
+        <p style="text-align: center;">
+            <!-- Пример правильного пути к изображению -->
+            <img src="/static/images/editing_bio/editing_bio.png" alt="Telegram Master" width="40%">
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Кнопка "Вверх" -->
+        <a href="#" id="to-top" title="Вверх"><i class="fas fa-chevron-up" aria-hidden="true"></i></a>
+    </div>
+</div>
+</body>
+</html>

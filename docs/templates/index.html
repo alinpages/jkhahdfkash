@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TelegramMaster 2.0</title>
+    <!-- Правильный способ подключения CSS -->
+    <!-- Подключение CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="/static/js/menu.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Стили для кнопки "Вверх" -->
+    <link rel="stylesheet" href="/static/css/to-top-style.css">
+</head>
+<body>
+<div class="container">
+    <!-- Подключение бокового меню -->
+    <div id="menu-placeholder"></div>
+    <div class="content">
+        <!-- Заголовок с центровкой текста -->
+        <h1 style="text-align: center; color: #00A6ED;">{{program_name}} 🚀</h1>
+        <hr/> <!-- Горизонтальная линия-->
+        <h2>🛠️ Технологии</h2>
+        Проект разработан с использованием следующих языков программирования:<br><br>
+        <!-- Описание проекта -->
+        <p>Проект <code>{{program_name}}</code> создан на основе библиотеки Telethon и активно развивается с
+            29.01.2022 года.</p>
+        <code>{{program_name}}</code> 🤖 представляет собой многофункциональный инструмент для работы с
+        <code>Telegram</code>.<br>
+        {{program_name}} предлагает широкий спектр возможностей, включая:<br>
+        <blockquote>
+            <a href="{{ url_for('inviting_page') }}">Инвайтинг</a> (приглашение пользователей) 💌,<br>
+            <a href="{{ url_for('parsing') }}">Парсинг</a> (сбор информации о пользователях и группах) 🕵️‍♂️,<br>
+            Работу с контактами 📇,<br>
+            Подписку и отписку от каналов и групп 🔔,<br>
+            Рассылку сообщений и файлов 📨,<br>
+            Настройку реакций на посты 🧐 и многое другое 🛠️.
+        </blockquote>
+        <p>
+            Благодаря гибким настройкам и возможности работы с несколькими аккаунтами, несмотря на ограничения со
+            стороны <code>Telegram</code>, <code>{{program_name}}</code> значительно экономит время и повышает
+            эффективность работы 💼.
+            Кроме того, <code>{{program_name}}</code> поддерживает подключение <a href="{{ url_for('settings') }}">прокси-сервера
+            🛡️</a>.
+        </p>
+        <div
+                style="border: 2px solid #f5c6cbf5; background-color: #f8d7da; padding: 20px; border-radius: 10px; margin: 20px 0; font-family: Arial, sans-serif;">
+            <h3 style="color: #721c24; margin: 0 0 10px;">Важно:</h3>
+            <p style="color: #721c24; margin: 0; font-size: 16px;">
+                <code>{{program_name}}</code>🚀 регулярно обновляется и дополняется новыми функциями,
+                чтобы соответствовать изменяющимся требованиям рынка 📈 и потребностям пользователей 🤝.
+            </p>
+        </div>
+        <!-- Информация о репозитории -->
+        <blockquote>
+            ⚠️ Проект {{program_name}} представляет собой личный (открытый) репозиторий, созданный для разработки
+            новых версий программы. Полнофункциональную
+            версию можно найти на канале <a href="https://t.me/master_tg_d">https://t.me/master_tg_d</a>.
+        </blockquote>
+        <!-- Изображение с центровкой -->
+        <p style="text-align: center;">
+            <!-- Пример правильного пути к изображению -->
+            <img src="/static/images/TelegramMaster_2.png" alt="Telegram Master" width="40%">
+        </p>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Раздел документации -->
+        <h2>Документация по работе с {{program_name}} 🚀</h2>
+        <p>Установка {{program_name}}:</p>
+        <ul>
+            <li><a href="{{ url_for('install_python_update_pip') }}">Установка Python</a></li>
+        </ul>
+        <p>Предварительная настройка {{program_name}}:</p>
+        <ul>
+            <li><a href="{{ url_for('preliminary_setting_of_program_installation_of_program_by_default') }}">Предварительная
+                настройка программы</a></li>
+        </ul>
+        <p>Регистрация aip_id и api_hash: </p>
+        <ul>
+            <li><a href="{{ url_for('registration_api_id_api_hash') }}">Регистрация aip_id и api_hash</a></li>
+        </ul>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Основные функции TelegramMaster -->
+        <h3>Основные функции {{program_name}}:</h3>
+        <ul>
+            <li><a href="{{ url_for('inviting_page') }}">🚀 Инвайтинг:</a></li>
+            <ul>
+                <li><a href="{{ url_for('inviting_page') }}">🚀 Инвайтинг 1 раз в час</a></li>
+                <li><a href="{{ url_for('inviting_page') }}">🚀 Инвайтинг в определенное время</a></li>
+                <li><a href="{{ url_for('inviting_page') }}">🚀 Инвайтинг каждый день</a></li>
+            </ul>
+            <li><a href="{{ url_for('parsing') }}">🔍 Парсинг:</a></li>
+            <ul>
+                <li><a href="{{ url_for('parsing') }}">🔍 Парсинг одной группы - групп</a></li>
+                <li><a href="{{ url_for('parsing') }}">🔍 Парсинг выбранной группы из подписанных пользователем:</a></li>
+                <li><a href="{{ url_for('parsing') }}">🔍 Парсинг активных участников группы</a></li>
+                <li><a href="{{ url_for('parsing') }}">🔍 Парсинг групп - каналов на которые подписан аккаунт</a></li>
+                <li><a href="{{ url_for('parsing') }}">🔍 Очистка списка от ранее спарсенных данных</a></li>
+            </ul>
+            <li><a href="{{ url_for('working_with_contacts') }}">📇 Работа с контактами:</a></li>
+            <ul>
+                <li><a href="{{ url_for('working_with_contacts') }}">📇 Формирование списка контактов</a></li>
+                <li><a href="{{ url_for('working_with_contacts') }}">📇 Показ списка контактов</a></li>
+                <li><a href="{{ url_for('working_with_contacts') }}">📇 Удаление контактов</a></li>
+                <li><a href="{{ url_for('working_with_contacts') }}">📇 Добавление контактов</a></li>
+            </ul>
+            <li><a href="{{ url_for('subscribe_unsubscribe') }}">🔄 Подписка, отписка:</a></li>
+            <ul>
+                <li><a href="{{ url_for('subscribe_unsubscribe') }}">🔄 Подписка</a></li>
+                <li><a href="{{ url_for('subscribe_unsubscribe') }}">🔄 Отписка</a></li>
+            </ul>
+            <li><a href="{{ url_for('sending_messages') }}">📧 Рассылка сообщений:</a></li>
+            <ul>
+                <li><a href="{{ url_for('sending_messages') }}">📧 Отправка сообщений в личку</a></li>
+                <li><a href="{{ url_for('sending_messages') }}">📧 Отправка файлов в личку</a></li>
+                <li><a href="{{ url_for('sending_messages') }}">📧 Рассылка сообщений по чатам</a></li>
+                <li><a href="{{ url_for('sending_messages') }}">📧 Рассылка сообщений по чатам с автоответчиком</a></li>
+                <li><a href="{{ url_for('sending_messages') }}">📧 Рассылка файлов по чатам</a></li>
+                <li><a href="{{ url_for('sending_messages') }}">📧 Рассылка сообщений + файлов по чатам</a></li>
+            </ul>
+            <li><a href="{{ url_for('working_with_reactions') }}">👍 Работа с реакциями:</a></li>
+            <ul>
+                <li><a href="{{ url_for('working_with_reactions') }}">👍 Ставим реакции</a></li>
+                <li><a href="{{ url_for('working_with_reactions') }}">👍 Накручиваем просмотры постов</a></li>
+                <li><a href="{{ url_for('working_with_reactions') }}">👍 Автоматическое выставление реакций</a></li>
+            </ul>
+        </ul>
+        <hr/> <!-- Горизонтальная линия-->
+        <!-- Разделы обратной связи и информации -->
+        <h2>Обратная связь</h2>
+        <p>Telegram: <a href="https://t.me/PyAdminRU">https://t.me/PyAdminRU</a></p>
+        <hr/> <!-- Горизонтальная линия-->
+        <h2>Дополнительная информация</h2>
+        <p>Telegram: <a href="https://t.me/master_tg_d">https://t.me/master_tg_d</a></p>
+        <p>📣 Не забудьте поделиться своим опытом и отзывами!</p>
+        <p>🚀 Приятного использования! 🚀</p>
+        <!-- Кнопка "Вверх" -->
+        <a href="#" id="to-top" title="Вверх"><i class="fas fa-chevron-up" aria-hidden="true"></i></a>
+        <hr/>
+    </div>
+</div>
+</body>
+</html>

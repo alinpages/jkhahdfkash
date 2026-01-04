@@ -1,0 +1,57 @@
+body {
+    font-family: 'Source Code Pro', sans-serif;
+    margin: 0;
+    background-color: #f4f5f8; /* Подходящий фон под баннер */
+    color: #e0e1dd; /* Цвет текста по всем страницам */
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: auto;
+    padding: 15px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    height: 100vh; /* Меню растянуто на всю высоту экрана */
+    overflow: auto;
+    font-size: 13px;
+    background-color: #f4f5f8; /* Цвет фона */
+}
+
+.sidebar a {
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    color: #777A7A;
+    border-bottom: 1px solid #9ea1a1;
+}
+
+.sidebar a:hover {
+    background-color: #b0b0b0;
+}
+
+.content {
+    margin-left: 270px;
+    padding: 20px;
+    position: relative;
+    z-index: 30;
+    background-color: #ffffff; /* Белый фон для документации */
+    color: #000000; /* Черный цвет текста */
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Тень для выделения контента */
+}
+
+.banner {
+    width: auto;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 8px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #00A6ED; /* Измените на желаемый цвет */
+}
